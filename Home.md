@@ -46,5 +46,9 @@ Jaccard algorithm is broadly used in text similarity retrieval (LEVENSHTEIN, 196
 **Performance:** Performance operator is used for statistical performance evaluation of classification tasks. This operator delivers a list of performance criteria values of the classification task. The classification task is the similarity extraction and that classification has the instances of data we wish to evaluate with the performance operator. To use this operator, it is mandatory to set roles to attributes from the similarity table as “label” and “prediction” roles, for which the Set Role(2) operator was responsible. The “label” attribute stores the actual observed values whereas the “prediction” attribute stores the values of label predicted by the classification process under analysis. This operator is connected to the “res” port of the process, indicating the end of the process. The output of this operator is a confusion matrix of the similarity table, and all metrics are calculated from this confusion matrix. The confusion matrix has two dimensions: label and prediction. It allows visualizing the performance of the algorithm. Each row (first dimension) represents the labels and the columns (second dimension) represent the predictions (or vice-versa).
 
 # Using the process
-## What to edit
-## What to configure
+
+Basically, you have to:
+1. Upload a dataset
+1. Set the roles of dependent variables
+1. Have a stop words file to upload in the Stopwords operator of the Process Documents main operator 
+
